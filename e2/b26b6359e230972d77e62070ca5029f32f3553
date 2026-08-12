@@ -1,0 +1,41 @@
+tests/reader-friendly-writing/test-decision-effort-writing.sh
+  s_4eea1c2847c729::t_a79003f2501d9f 42
+  s_4eea1c2847c729::t_50cf150dfc6594 41,43-44
+  s_4eea1c2847c729::t_2d24f5a034047b 1-9,11-39,45-47,49-58,60-75
+  s_4eea1c2847c729::t_cd8207bf60eb83 48
+  s_4eea1c2847c729::t_43c05049f5ca32 10,40,59
+skills/create-pull-request/SKILL.md
+  s_4eea1c2847c729::t_dd95c5e50cc329 106-108,131-133,144-147,219,224-225,238-239
+skills/review-changes/SKILL.md
+  s_4eea1c2847c729::t_dd95c5e50cc329 115,127-131
+tests/reader-friendly-writing/decision-effort-fixtures.md
+  s_4eea1c2847c729::t_b569f33ade5dec 8,38
+  s_4eea1c2847c729::t_2d24f5a034047b 1-7,9-37,39-52,54-66
+  s_4eea1c2847c729::t_43c05049f5ca32 53
+skills/reader-friendly-writing/SKILL.md
+  s_4eea1c2847c729::t_bd46d5c15ec201 110
+  s_4eea1c2847c729::t_43c05049f5ca32 4-7,14-20
+  s_4eea1c2847c729::t_26c4c20497250e 40
+  s_4eea1c2847c729::t_dd95c5e50cc329 13,22,24-28,34,36-39,108,111-114,137-139,173-180,186,189-192,201-202,209-210,212
+skills/brainstorming/SKILL.md
+  s_4eea1c2847c729::t_bd46d5c15ec201 274
+  s_4eea1c2847c729::t_dd95c5e50cc329 275-277,286-289
+skills/improve-workflow/SKILL.md
+  s_4eea1c2847c729::t_43c05049f5ca32 37-39,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "e2b26b6359e230972d77e62070ca5029f32f3553",
+  "prompts": {},
+  "sessions": {
+    "s_4eea1c2847c729": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ff505-0696-7743-8b19-103a28184d54",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "Torrey Tsui <torrey.tsui@lendable.co.uk>"
+    }
+  }
+}
